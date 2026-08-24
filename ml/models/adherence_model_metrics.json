@@ -1,0 +1,32 @@
+{
+  "random_forest": {
+    "accuracy": 0.931,
+    "precision": 0.9309612320764737,
+    "recall": 0.9460334592552617,
+    "f1": 0.9384368308351178,
+    "auc_roc": 0.9763271270798818
+  },
+  "rule_based": {
+    "accuracy": 0.6076,
+    "precision": 0.9987797437461867,
+    "recall": 0.2944774239971218,
+    "f1": 0.4548485690469575
+  },
+  "gate_passed": true,
+  "best_params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 4,
+    "max_depth": 10
+  },
+  "feature_importances": {
+    "location_home": 0.15620168703522017,
+    "activity_stationary": 0.4147736320958185,
+    "activity_walking": 0.11169824096610818,
+    "activity_running": 0.03010062339514133,
+    "activity_in_vehicle": 0.11907769293425796,
+    "hour": 0.02929742184206673,
+    "is_routine_period": 0.11591510264216408,
+    "day_of_week": 0.004640651524054835,
+    "recent_adherence_rate": 0.01829494756516828
+  }
+}

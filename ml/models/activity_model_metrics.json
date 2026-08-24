@@ -1,0 +1,12 @@
+{
+  "precision": 0.9938114306516199,
+  "recall": 0.995260663507109,
+  "f1": 0.994535519125683,
+  "auc_roc": 0.9998832300596289,
+  "gate_passed": true,
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 6,
+    "max_depth": 15
+  }
+}
