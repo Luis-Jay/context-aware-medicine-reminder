@@ -11,3 +11,24 @@ ml/data/processed/
 # Intermediate sklearn artifacts, reproducible via ml/scripts/train_*.py
 # (deployable exports in ml/models/exported/ ARE tracked)
 ml/models/*.joblib
+
+# Expo / React Native (app/)
+.expo/
+app/dist/
+app/web-build/
+app/expo-env.d.ts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+*.tsbuildinfo
+app/ios/
+app/android/
+
+# Firebase config - real secrets, never commit
+app/.env
+.env*.local
