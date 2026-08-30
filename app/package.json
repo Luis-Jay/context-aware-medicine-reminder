@@ -1,0 +1,15 @@
+{
+  "name": "context-aware-medication-reminder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Context-Aware Medication Reminder System for Elderly Users - mobile app",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:rules": "ts-node src/rules/adherenceRules.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

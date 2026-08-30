@@ -1,0 +1,5502 @@
+[
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 5.992091108059138,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7710065808892962
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 17.95863770786185,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.873190926008271
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.833973410067756,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9455405216278262
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.821889447888683,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8778851419137768
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 9.230886592395914,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.4999641836759428
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.069648500148777,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7094278025198996
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.485645342809484,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7317724331512322
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.556533892811004,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5079404359922612
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 16.754967730671943,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6514103809140539
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.07059431772587,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5001952172901528
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 20.6853217847623,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.837546929843272
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 14.637335947254208,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.4803511624367801
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.802742642119743,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7867484508670615
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.109047692741974,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5568634119221185
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.147993782719983,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7236598912507721
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 6.3932712160778395,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9548108484613259
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.826349165220469,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7696095972015081
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 13.40745634786769,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5324405689595172
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 16.701012416766776,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7892144012012504
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.586659309345674,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8915490533865251
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.71490673950448,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7076362206203428
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.721038422277545,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7717493117674857
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.78603604124173,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8632239435179299
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 4.459920938449322,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8009787748234748
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.956632136007295,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7261742116909728
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.0238680177117,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.560752213017286
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.030194390949715,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6935901131287954
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.845361900944624,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.875438686604906
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.803939126123126,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9335148595144833
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 16.12154153756775,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5712672428613066
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.784939557525083,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6692706991799469
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 19.074682153871695,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.3471279303693548
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 16.252829434157682,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5596376958961025
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.766534451749426,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9119443916335089
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 10.554294200260385,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.49020651667601467
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 3.381495623723211,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7382728470500384
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 10.31449699893759,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5424321883158043
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 14.738669764584214,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.3477454815057654
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.28455376874456,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8522130804079041
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.710207796886605,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9067153668202039
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 6.094357331433877,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9750226586743799
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.20521213261226,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.650879128526458
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.315081050339295,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8212694688119963
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.580756209379068,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7523978705159134
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.95724656134567,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5696671281230393
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 11.604908683373973,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.522529926985669
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 2.92338936913338,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5606249924627787
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.41503244205463,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9767887809904594
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 16.68859928937602,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8635893568941186
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 18.11202833732606,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7360627428503274
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.241281723030408,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5375020482545632
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.45442243818645,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5652347925648825
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.280674836337543,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6769844981142271
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 9.071210694681286,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9086880829025928
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.650650655750763,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9309255364113574
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.64301360908074,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8865113273548432
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.858492092974373,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6837492757515113
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.185318851281236,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7801505349568143
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 12.57314516481514,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8925407942335875
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.561046898750114,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5666054888192702
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.254623914069306,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7382579823688094
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 9.675827355406884,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6898814267294159
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.673711393756417,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.547500820725537
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 8.907048166511737,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.49468278647665215
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 6.290364051573415,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8685223640205111
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 18.688447632677548,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7216054671128919
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 22.520405094227776,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.40908715353093533
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.669514150042846,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5771244887171499
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.510480353057904,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7096480215993366
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 8.284955289861665,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8770459345748653
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.855586094183543,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9116633810503815
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.915978163603231,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7669814175063735
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 16.230024878543468,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6924358644873705
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.64820835102525,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5719983216822402
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.748689839515556,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8248958040515311
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.7790851187074,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.46684362847821764
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.723642955351036,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.668266157146366
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 18.57214844267771,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8603359014547565
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 7.0001455883379045,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8084844884680663
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.778182746712556,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.3463842512769898
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 22.1612121868108,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.4363887466908766
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.819641493940376,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8501627983853227
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.769217145561086,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.665042477053028
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 18.1408423840272,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5577646131978661
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 20.348437079724786,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8390040175964799
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.969690994945479,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9333108085417965
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 7.664841941602276,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6269708125017688
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.917805896749387,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6030400339168221
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.737008017274356,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9302107728830081
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.888923234422215,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8532001764492803
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.012889085651707,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5800643467451132
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.43677700540219,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.639712637057557
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.24394099358984,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6600062833956926
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.667911037057063,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9181684082535594
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.559320362942964,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7942856214297515
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.009225787412355,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7338134675847724
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.579589638339433,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7832357944218872
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.75222083887167,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5920849644281987
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.245450018726855,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7361661549920211
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.226608152541704,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.48607419479779784
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.84289331915396,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6416416148597804
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 16.62936911331651,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.49525177655711117
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 13.053654005270221,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8840704318372942
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.386745295802776,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7240171684811234
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.00178430835005,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8395218939656396
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 23.798499186718367,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7267480507105248
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 13.243522810147025,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6696050395125712
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.698356308107221,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8782120388079312
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.985258944421965,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.525303839410642
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.083322600679523,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5850259128135644
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.105110912128275,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7535436527020938
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.767213270841328,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8532883508160962
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 8.915998142362469,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6317244650503597
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.22333966014953,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7122301723996224
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 2.8742372269615633,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.797505825021739
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.281676614195556,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7570097995984282
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.536439488920124,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.6328159313225569
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 5.177714784257712,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6889613988743434
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.600226520102293,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6796510028426996
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 9.956999731762494,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9257504161258733
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 10.480393492302504,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9465865553983269
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 16.429139119686795,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9368345436539897
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 14.166395916493661,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.34898241083761705
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.04437915201307,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8770268800886317
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.660758103892666,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7336972795988004
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.174917578820473,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6124389007540341
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 17.69324387762646,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6744083063474449
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 23.528762620196353,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6046449075551149
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.7621746100450535,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8531717242104827
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.574009578783368,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8676923767294527
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 3.9009984620458313,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9749940656614159
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 16.256179992070546,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.45464804744655124
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.126700488512977,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7419539608113135
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 22.4749060342886,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6163037609777797
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.481751884988132,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7636202544181502
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.589632005624342,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8192553174926536
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.004786168814974,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8446740414253519
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 9.447503979187491,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9079526815920175
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 23.662141979038903,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7495885693636889
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.75008444725381,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7628259130696249
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 6.505325212768647,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8487795437168179
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 5.141614949250721,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7725285833503064
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.508198735982926,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.49653553951279583
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 23.703225589299414,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8356455257661867
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.084663711147343,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6949322170894834
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.603579557782673,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7162674045124436
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 10.962327818468605,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.42561680771415455
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.670377558299,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.842552479566767
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 22.14211421440678,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6653627199597802
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 8.164400802304677,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9211428916016752
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.607850620852783,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8438778850178399
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.29360443438635,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.4936913885659933
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.943677350046972,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.35888852109540176
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.84469583050639,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.562612510494769
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 2.6821603557478326,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.4056341569363659
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 22.692289192243734,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6785113869624632
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.4444563027079,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.598953509098935
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.33180887579302,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7530239749279357
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.87040450786518,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9323364246888202
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.821775602242854,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.42444080527839956
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.978078631833377,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.47412582223729144
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 10.941599433620452,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9413414069247715
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.846947794212458,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.31085187972489675
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.200216777190352,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7690060431090698
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 18.36580641147641,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.5805390357049032
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 6.677635441773644,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7096620319701715
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.924560671896025,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6989185283436691
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 19.2138438744501,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.834254616105386
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.119438965914403,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.82553332482377
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.6163616790534325,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5586660690972004
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.971509735907691,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.29190034526417724
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 14.50212518480466,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7615501766553053
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.179211343320492,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9464741861335966
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.121241803531344,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6013250123239767
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 21.792844471487577,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8322331068128538
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.28885074709228,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7817873633645097
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 7.700918211084336,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8921911505179103
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 19.365636142613628,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8671048238320818
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.42662169998129,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8824453866385757
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.858873137815777,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7910147457370568
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 11.846320850658351,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6002870831134649
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.799019866736977,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.36876876218701377
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.69800068382689,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9872256919082599
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 17.914647462131846,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7317179933028414
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.080531652207677,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8792046095063938
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.523914649904433,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9711240303095442
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.304949000426621,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.14261920140447285
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.659345685287104,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7713076987160762
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 6.866428308336959,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5780201754603792
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.088039503323749,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8835542449353071
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.941409418923353,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.6894654090312393
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 0.19781412522235797,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.748021256886365
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.955777170596784,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9397670802690382
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 4.694516732832803,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.4010245400140566
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.891036528242712,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.620820224788722
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.6939588804791,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9073716246761935
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 15.428762676120918,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6561212742486711
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 10.94216492319597,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7807217626365256
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 6.898296251955387,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5998976890516673
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.605499257070827,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7445658221090332
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.321108422555795,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5538996396151218
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 2.7228081727170723,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5986062095837118
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.474651767988206,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7836575983878116
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.56602581487196,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5892759806492789
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.718327084856584,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9044425012108996
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.090428634272166,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7705326996396021
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.179392726216918,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.808059849516247
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.700355275740884,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9527140672460203
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 13.734341147439888,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7083668766367751
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.578202219258621,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8621528560696502
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.353418056290304,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.401352309762203
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.683905699984861,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7357708008188352
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 22.82540004905146,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9446742117703519
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.935748423154819,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8563662238837818
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.310055337801717,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5154855278488029
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.446715207859004,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7616691052614677
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.535584882573487,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9567794600350232
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.989208479034403,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.32309472690190244
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.106912972856428,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8308848083823891
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.9205647144121,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.642664366883692
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 1.8135949077424565,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8407929300829159
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 17.541503093349604,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5011115505017776
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.774199282591734,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8147525150157446
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.413313038901318,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8671829605808388
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.680407256178107,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5099315582162887
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.504734823494653,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.28846291335984825
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 0.4775189252769403,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8347094207198242
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 19.947697385998392,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.45498172151851823
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.226424642673294,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7961860433170612
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 20.484836058200052,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.865325076775513
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.209206740448433,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.20837326808505646
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.501883756174914,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9094308869882237
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 16.71615503612427,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7778933628703762
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.046132049535917,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6337951006014746
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.490169603415897,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6496266172606193
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 7.224351633974653,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6139996017317293
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 9.010181044485643,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.824300389062762
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.199299644687527,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7179281558254349
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.503229298279425,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.827569981270338
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 20.177408670419677,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6250838389896382
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.7625091633194,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7790798518553733
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 4.276921137829453,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.711718772515719
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.071416432533203,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9170802904653257
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.92044789927275,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7851593375532689
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.598492643037385,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6015816212699607
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 12.019329472752442,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9136072222549934
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.325785816216252,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7292163054805408
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 9.299338031761009,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8085822271918299
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.229628242441956,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6048750634114045
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.593666912530175,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7372440439168065
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.517243008889496,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7623892256140082
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.128181189911736,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7747327583298397
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.75946626659366,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9230373385975988
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.95553900566205,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5855257065807841
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.251918744610686,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5119818253015044
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.453186673825606,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5825229598170333
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.369458124369324,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5166776911148624
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.796158677730617,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7522912522510751
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.9042689704501825,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7291613266913413
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.499261946681221,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8501263199903505
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.284875061623982,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7649241595205103
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.539044494926554,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.25958833342203125
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.78387896814553,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.681710661780052
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 8.976725564997968,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6645098317095662
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 19.065173467737626,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6373913126812362
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.596226589874174,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8076762383471653
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.504386734176116,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5244350199930676
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 19.805125483698834,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6890440853169961
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.801110024891507,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5936054567155683
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.526530239187565,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8371288048490887
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 12.368038978176374,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7239885142157857
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.42551266287815,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7774986636579101
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.238983024740993,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9006082130848707
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.383936110401926,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.39724999370911623
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.58426398783311,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9266272629578346
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 21.539488024163887,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.40671953129674904
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.99043699650772,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6744289659850699
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.064197134482116,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7573444907334476
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.682471050092957,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9158594139150478
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.745150088426772,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6241925277966538
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.457575470276652,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7149371961900185
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.45559693581663,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9643640142438797
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.31038467560934,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.662575346921796
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 9.24811843955053,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9233125403435908
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.421553116462952,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7303962206282545
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.276042111486337,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.79092945421417
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.961492158903273,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5489841951864809
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.170162771533626,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8075856988065834
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.832746598912795,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8709157814738251
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.720754923595813,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8648164715373828
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.503090126091152,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5752532871035823
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.87265615062845,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.668734722850245
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 15.456762193983607,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5689670912757635
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.957180593364622,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.962579100437895
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.236801259396152,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7357197017791443
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 10.906343798006702,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.29790315254381095
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 21.459470040227355,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9298366728051709
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.91323271085144,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.628012648985888
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.482924813553353,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.6311031793715912
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 18.407733007043085,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8810944781192754
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.735056450419062,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6613603223449525
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.658607774544622,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8394686968010484
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 9.314981199623375,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.788298100405767
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 10.71184223570687,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6868353521134956
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.74786432135409,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6358693925358005
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.349448586373175,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6326090636707797
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 9.025530023658451,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8688957700930074
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 15.633957282434697,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7270760799768589
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.604958664527938,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.48428808282219515
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.094973454763153,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.47482919961565395
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 19.61691657484904,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7377282243877364
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.868601713192696,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8615656039866271
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 21.245389863497106,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7407967028761326
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 17.04109803341,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.894761563820635
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 17.54405907243552,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.48419058311914714
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.139474028277313,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.43094404812993947
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.67078192187595,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8566889934717554
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.30808401042151,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8966561625656139
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.151195880419856,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6946951783128722
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 2.265618627473362,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6153512178890128
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.990424523677246,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9547626893849477
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.8221482545175345,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7567397895830494
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.98981277446636,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.700460437264441
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 22.15694697686703,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.41619377829173704
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 14.196807213737443,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5925754948949127
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 11.538195515462842,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5886305081836343
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.174563668994253,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7933769202215308
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 19.298137111180854,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.745376182061786
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 11.578225356380825,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6206993199141497
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.738816484169995,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5141199713633577
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 8.88002167799448,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.796693590846969
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 13.584023411039764,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.49821759209878086
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 11.222275820642656,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8944277904108394
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.88170470756437,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8471519955614646
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.71774549709775,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8317068797806293
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 16.780083584271495,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8624652865053464
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 8.966104538205848,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.797996671497953
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.257992955225735,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.32887380503109176
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 14.428898278530877,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.575292782737842
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.586814630714375,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7641130588670402
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 21.529981647714333,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.45417514830088634
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.136731156097186,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6232710245250478
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.762016123995032,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.3183939912087875
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 8.127138593368002,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6423519329613742
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 9.50205412117315,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8642794848722589
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.5346804853216165,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5530021975011509
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.331001176422323,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8134203469446265
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.82742731241162,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8160398315619685
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 16.990738821413068,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8014051583024818
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 16.631523849055473,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9063491157537498
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 20.87664011840697,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6970904271944706
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.211586308015818,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9732161102620022
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.892184304050251,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7481112842563408
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 13.050572115524956,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9043266044821073
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 13.54712438696235,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7387224345083745
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.671081162390529,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7491491777423429
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.251557767319703,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9850907463461972
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.872080657878811,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5536403525312161
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 1.1259027650938185,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7414042912443994
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.404279301710456,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6527054134828002
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.62694669185401,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.3875173239073557
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.161631613271908,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5675393671567468
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.420196057032406,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8461870660698715
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 0.8299870640565707,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8636524296111873
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 13.476672519931132,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8854051028582335
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.41791027568068,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7137686575076115
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 11.028187875463198,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7734046903406275
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.968861641553623,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5748267904249367
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 10.619675899680086,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9515640594108637
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.993701296050393,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7873393502604082
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.057124382880204,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.550223537879435
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.535267801660353,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8116354557643537
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.186964437174392,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.5849929259807625
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.18132959597546,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8494427701960041
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.358247836368047,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7740160381883946
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 11.435446110631663,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5747347441107322
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.843542379004547,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8541564909654201
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.495245895180123,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7729656929203328
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 1.6129208156289634,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6984620615968861
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.89606433579553,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6001584794808553
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 16.789868316168423,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.90396608227835
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 3.7594488476619263,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9587774057020217
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.576516757842992,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6508016535859397
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.772995484979697,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7920218678606711
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.41002454839461,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.711873954847625
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.769173449708266,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.7638023436545959
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.967734283919782,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.4531317066077242
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 18.327470165723394,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8440410488184222
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.410474390927808,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6995670573733466
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 9.532957579352823,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.4912386067269717
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.78179202139943,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9744578071443294
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.464069522646312,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.680363400629148
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 18.041368998137568,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.47495381721414054
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 14.505385304405841,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.899880796568771
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.734927812705145,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8329434185631034
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.51744750444064,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5980251455214939
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.434853082413543,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.6069925332875643
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 2.647494674440173,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6622251524820132
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.93703940302211,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8062765079195904
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 11.011920371420894,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.6936541583466084
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 8.456830025899519,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5895400979376961
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 8.406629274283338,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9383086572125233
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.101265712224667,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.5675893917049587
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.5460072044527315,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7419106738264255
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.53048773520529,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6051784910649944
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.205327471355506,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8989473670430562
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 7.976621804818486,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.5068573017457217
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 8.081757950327892,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.5362564193531496
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.086927297101944,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9239839847226201
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.263001025483707,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7511676923093138
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.81591665765114,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7102601357363455
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.082511723626416,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7426782631891597
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.301515222764962,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8921057405013417
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 6.667412617302697,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.6417023987091618
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.994330954656675,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.4827587931023142
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.075317152843667,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7422922370371117
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.111449465544748,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8910058894825004
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 12.071522899075257,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9426330630997767
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 19.075213408283446,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9093520827263689
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.313059697330514,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.31401120343416894
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.136473406591183,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6985200962834511
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 12.160803189017935,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.4492597168426834
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 4.991378351179731,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8633720544051569
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 12.214341504632129,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.5797540786780099
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 23.363520262037476,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.870395329183072
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 18.702680750108957,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.928302682191657
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.787317030199719,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7283837420339213
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.40028279234684,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7726311073236746
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.83732043435061,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8459026154570042
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.73233014428954,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7277954576195989
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.848191729110148,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.919265554507707
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.987896336961224,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8497486764683047
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 8.848018648745152,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.5966762038967806
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 8.554027562716145,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.37693305554996653
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 13.09885977476249,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7764963273207874
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.71739785810973,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7136641390464734
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 20.402331194159487,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8255096879040158
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.96131106245037,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7281471914488173
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 13.144040837733302,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8313920939810707
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.229005978941836,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.49075269323957793
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.359108125485745,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8109657162277958
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.122127903431952,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.40351467456495205
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 20.551659987339082,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7310857421124309
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.98862956012877,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.8793274572163758
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.814679467548107,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7413914298752959
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.214325504710306,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5567061876259106
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 19.06397803062017,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7302775840049317
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 6.807451219335482,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.9539798758551647
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 17.986722000274366,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8011500861778494
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.269477063217195,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7649046432583702
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 8.345961990598967,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9103107256328533
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 23.96509409814658,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8439367165826027
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.3815928700226525,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6181953792175151
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 7.891502358382002,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5185974645887174
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 19.901681567182724,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8785809036067226
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 17.959551208526094,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.8950953016797348
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.57886946465162,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.7177813404518248
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 11.535343570944157,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.591161457776159
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 19.89007746498184,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8476733166198221
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 19.559756189229184,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8580180171152313
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 12.244816514220295,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7969351101472401
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.89856150695511,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.7396083810532219
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 12.362693093746627,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6493933806302322
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 5.319599831829443,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.8624249293820847
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.769425253947562,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.6200216302081765
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 12.147552403419958,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.694998681854227
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 5.813093598817071,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.6511497934874121
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 9.190749900801887,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.9762013759412393
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.715804258251828,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.39028076061409145
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 9.080237460976194,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8316534356976029
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 8.081126055451177,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6118120859528441
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 18.421821434043007,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.7267211525451732
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.955395636854961,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6287554363723985
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.739161305054411,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.5204587128410388
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 7.604355290203263,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.7578339168947349
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 18.514774595806077,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.9603819358801143
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 18.863673593990423,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9288444319268936
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.673016082754856,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8929075320171955
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 12.68481545243468,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.8766851093629869
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "stationary",
+      "hour": 7.946439787823549,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.8404189583144008
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 17.689778976523343,
+      "dayOfWeek": 2,
+      "recentAdherenceRate": 0.9503622413484396
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 23.91791588777697,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6287606947012786
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 7.919003189757876,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8051861041170681
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.601614715430035,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7549022040824582
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 14.333929257101897,
+      "dayOfWeek": 4,
+      "recentAdherenceRate": 0.3662468915771278
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 20.46210530426578,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.895440798511225
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "running",
+      "hour": 18.421606839301663,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.6254871716526393
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 3.449778043772297,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.617912969489455
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 21.498774407435945,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.3925555252979607
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 14.190453471154271,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.9044532436758477
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 20.042743796070212,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.8398239859627523
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 18.335302185276856,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.7490469825222562
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "in_vehicle",
+      "hour": 20.367484138775403,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.768244965324257
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 18.95845620474624,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.761774228582524
+    },
+    "expected_favorable": true,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "walking",
+      "hour": 22.081068501326833,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.8099655362926756
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "stationary",
+      "hour": 14.835176008837617,
+      "dayOfWeek": 0,
+      "recentAdherenceRate": 0.7319243431535573
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 10.855581274285896,
+      "dayOfWeek": 3,
+      "recentAdherenceRate": 0.9355362586944466
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": false,
+      "activity": "walking",
+      "hour": 17.736010117770387,
+      "dayOfWeek": 1,
+      "recentAdherenceRate": 0.6644332157635299
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": true
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "in_vehicle",
+      "hour": 10.53812709680259,
+      "dayOfWeek": 6,
+      "recentAdherenceRate": 0.788397557432572
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  },
+  {
+    "context": {
+      "locationHome": true,
+      "activity": "running",
+      "hour": 1.792283735077942,
+      "dayOfWeek": 5,
+      "recentAdherenceRate": 0.9135769590279457
+    },
+    "expected_favorable": false,
+    "expected_is_routine_period": false
+  }
+]
