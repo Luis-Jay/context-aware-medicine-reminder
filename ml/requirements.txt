@@ -1,8 +1,23 @@
+# Core pipeline (preprocess/train/export scripts, weak-labeling, calibration).
 pandas>=2.0
 numpy>=1.24
 scipy>=1.10
 scikit-learn>=1.3
-tensorflow>=2.15
-tensorflow_decision_forests>=1.8
+pyarrow>=14.0        # parquet read/write (pd.read_parquet/to_parquet)
+joblib>=1.3
+
+# Legacy/fallback export path only (export_models.py -- superseded by
+# export_models_json.py, which is what the app actually consumes; see
+# app/README.md "ML models"). Not required to retrain or to reproduce the
+# app's models -- only needed if you specifically want the m2cgen JS or
+# Core ML (.mlmodel) exports. coremltools' sklearn-conversion API caps out
+# at scikit-learn<=1.5.1 (it self-disables on newer sklearn) and has no
+# working native runtime outside macOS -- expect it to be conversion-only,
+# unverified, on Windows/Linux.
+m2cgen>=0.10
 coremltools>=7.1
-tqdm>=4.66
+
+# NOTE: tensorflow / tensorflow_decision_forests were removed -- nothing in
+# scripts/ imports them. TF-DF/YDF Random Forests can't convert to TFLite
+# (that's why export_models.py moved to m2cgen/JSON export instead; see its
+# docstring), so there was never a reason to train through TF here.

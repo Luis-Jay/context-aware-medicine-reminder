@@ -17,7 +17,7 @@ export async function setHomeCoordinate(coord: Coordinate): Promise<void> {
   await AsyncStorage.setItem(HOME_KEY, JSON.stringify(coord));
 }
 
-function haversineMeters(a: Coordinate, b: Coordinate): number {
+export function haversineMeters(a: Coordinate, b: Coordinate): number {
   const R = 6371000;
   const toRad = (deg: number) => (deg * Math.PI) / 180;
   const dLat = toRad(b.latitude - a.latitude);

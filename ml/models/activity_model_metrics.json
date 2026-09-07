@@ -1,12 +1,15 @@
 {
-  "precision": 0.9938114306516199,
-  "recall": 0.995260663507109,
-  "f1": 0.994535519125683,
-  "auc_roc": 0.9998832300596289,
+  "precision": 0.9949035311248635,
+  "recall": 0.99635435654393,
+  "f1": 0.9956284153005465,
+  "auc_roc": 0.9998975822178517,
   "gate_passed": true,
   "best_params": {
-    "n_estimators": 300,
-    "min_samples_leaf": 6,
-    "max_depth": 15
-  }
+    "n_estimators": 100,
+    "min_samples_leaf": 4,
+    "max_depth": 10
+  },
+  "train_windows_real": 44724,
+  "train_windows_ltmm_weak": 14200,
+  "ltmm_folded_in": true
 }

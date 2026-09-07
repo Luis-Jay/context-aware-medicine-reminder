@@ -4,8 +4,8 @@ import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import type { RootStackParamList } from "../navigation/RootNavigator";
 import { useLocation, useAccelerometerWindow } from "../services/sensors";
 import { getHomeCoordinate, setHomeCoordinate, isAtHome, Coordinate } from "../services/home";
-import { predictActivity, predictAdherence } from "../ml/models";
-import { evaluateRule, combineDecision, ActivityState } from "../rules/adherenceRules";
+import { classifyActivity, predictAdherence } from "../ml/models";
+import { evaluateRule, combineDecision } from "../rules/adherenceRules";
 import {
   isFirebaseConfigured,
   writeDebugEvent,
@@ -14,8 +14,6 @@ import {
 } from "../services/firebase";
 
 type Props = NativeStackScreenProps<RootStackParamList, "DebugHome">;
-
-const ACTIVITY_THRESHOLD = 0.5;
 
 export default function DebugHomeScreen({ navigation }: Props) {
   const location = useLocation();
@@ -40,8 +38,9 @@ export default function DebugHomeScreen({ navigation }: Props) {
 
   const locationHome = location.coords ? isAtHome(location.coords, home) : false;
 
-  const activityProbability = accel.features ? predictActivity(accel.features) : null;
-  const activity: ActivityState = (activityProbability ?? 0) >= ACTIVITY_THRESHOLD ? "walking" : "stationary";
+  const classified = accel.features ? classifyActivity(accel.features) : null;
+  const activityProbability = classified?.probability ?? null;
+  const activity = classified?.activity ?? "stationary";
 
   const now = new Date();
   const hour = now.getHours() + now.getMinutes() / 60;
@@ -138,6 +137,8 @@ export default function DebugHomeScreen({ navigation }: Props) {
 
       <View style={styles.spacer} />
       <Button title="Model Info" onPress={() => navigation.navigate("ModelInfo")} />
+      <View style={styles.spacer} />
+      <Button title="Notification Engine" onPress={() => navigation.navigate("EngineStatus")} />
     </ScrollView>
   );
 }

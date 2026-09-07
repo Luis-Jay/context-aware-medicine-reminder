@@ -1,32 +1,32 @@
 {
   "random_forest": {
-    "accuracy": 0.931,
-    "precision": 0.9309612320764737,
-    "recall": 0.9460334592552617,
-    "f1": 0.9384368308351178,
-    "auc_roc": 0.9763271270798818
+    "accuracy": 0.927,
+    "precision": 0.9247851002865329,
+    "recall": 0.9433686518085495,
+    "f1": 0.933984445650208,
+    "auc_roc": 0.9758039087601841
   },
   "rule_based": {
-    "accuracy": 0.6076,
-    "precision": 0.9987797437461867,
-    "recall": 0.2944774239971218,
-    "f1": 0.4548485690469575
+    "accuracy": 0.6182,
+    "precision": 1.0,
+    "recall": 0.3025210084033613,
+    "f1": 0.4645161290322581
   },
   "gate_passed": true,
   "best_params": {
     "n_estimators": 100,
-    "min_samples_leaf": 4,
+    "min_samples_leaf": 2,
     "max_depth": 10
   },
   "feature_importances": {
-    "location_home": 0.15620168703522017,
-    "activity_stationary": 0.4147736320958185,
-    "activity_walking": 0.11169824096610818,
-    "activity_running": 0.03010062339514133,
-    "activity_in_vehicle": 0.11907769293425796,
-    "hour": 0.02929742184206673,
-    "is_routine_period": 0.11591510264216408,
-    "day_of_week": 0.004640651524054835,
-    "recent_adherence_rate": 0.01829494756516828
+    "location_home": 0.1515490342529337,
+    "activity_stationary": 0.40310047455264053,
+    "activity_walking": 0.1009578559634669,
+    "activity_running": 0.029163588574204286,
+    "activity_in_vehicle": 0.12988479917222442,
+    "hour": 0.046251558636323464,
+    "is_routine_period": 0.11179633531944638,
+    "day_of_week": 0.005630631668182295,
+    "recent_adherence_rate": 0.021665721860578045
   }
 }

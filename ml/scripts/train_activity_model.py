@@ -6,6 +6,17 @@ Uses a subject-wise train/test split (not a naive row-wise split) because
 overlapping sliding windows from the same subject are highly correlated;
 splitting by row would leak near-duplicate windows across train/test and
 inflate the reported F1/accuracy.
+
+If ml/data/processed/ltmm_pseudolabels.parquet exists (produced by
+weak_label_ltmm.py, which itself requires a model already trained by THIS
+script on real labels), those confidence-filtered pseudo-labeled LTMM
+windows are folded into the TRAINING split only -- via sample_weight, real
+labels get weight 1.0 and LTMM pseudo-labels get their (lower) weight from
+that file. The held-out test split is built from real-labeled data only,
+before any LTMM merge, so reported F1/precision/recall/AUC always reflect
+real ground truth, never self-generated labels. Run this script twice to
+fold LTMM in: once before weak_label_ltmm.py (produces the real-only model
+weak_label_ltmm.py scores LTMM with), once after (produces the final model).
 """
 
 import json
@@ -23,6 +34,7 @@ import joblib
 DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "processed"
 MODEL_DIR = Path(__file__).resolve().parents[1] / "models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
+LTMM_PSEUDOLABELS_PATH = DATA_DIR / "ltmm_pseudolabels.parquet"
 
 FEATURE_COLS = [f"feat_{i}" for i in range(16)]
 LABEL_COL = "activity_bucket"
@@ -42,9 +54,32 @@ def main():
     X_train, X_test = X[train_idx], X[test_idx]
     y_train, y_test = y[train_idx], y[test_idx]
     groups_train = groups[train_idx]
+    weight_train = np.ones(len(X_train))
 
-    print(f"Train windows: {len(X_train)} | Test windows: {len(X_test)}")
+    print(f"Real-labeled train windows: {len(X_train)} | Test windows: {len(X_test)}")
     print(f"Train subjects: {len(set(groups_train))} | Test subjects: {len(set(groups[test_idx]))}")
+
+    if LTMM_PSEUDOLABELS_PATH.exists():
+        ltmm = pd.read_parquet(LTMM_PSEUDOLABELS_PATH)
+        ltmm["group"] = ltmm["source"] + "_" + ltmm[GROUP_COL].astype(str)
+        X_ltmm = ltmm[FEATURE_COLS].to_numpy()
+        y_ltmm = (ltmm[LABEL_COL] == "walking").astype(int).to_numpy()
+        groups_ltmm = ltmm["group"].to_numpy()
+        weight_ltmm = ltmm["sample_weight"].to_numpy()
+
+        X_train = np.concatenate([X_train, X_ltmm])
+        y_train = np.concatenate([y_train, y_ltmm])
+        groups_train = np.concatenate([groups_train, groups_ltmm])
+        weight_train = np.concatenate([weight_train, weight_ltmm])
+
+        print(f"Folded in {len(X_ltmm)} LTMM pseudo-labeled windows "
+              f"(sample_weight={weight_ltmm[0] if len(weight_ltmm) else 'n/a'}, "
+              f"{ltmm[GROUP_COL].nunique()} subjects) -- training only, never in test.")
+    else:
+        print(f"{LTMM_PSEUDOLABELS_PATH} not found -- training on real labels only "
+              f"(run weak_label_ltmm.py after this, then re-run this script to fold LTMM in).")
+
+    print(f"Final train windows (real + weak): {len(X_train)}")
 
     param_dist = {
         "n_estimators": [50, 100, 150, 200, 300],
@@ -58,7 +93,7 @@ def main():
         base_clf, param_dist, n_iter=20, cv=cv, scoring="f1",
         random_state=42, n_jobs=-1,
     )
-    search.fit(X_train, y_train, groups=groups_train)
+    search.fit(X_train, y_train, groups=groups_train, sample_weight=weight_train)
     clf = search.best_estimator_
     print(f"\nBest params: {search.best_params_}")
     print(f"Best CV F1: {search.best_score_:.4f}")
@@ -85,7 +120,14 @@ def main():
 
     joblib.dump(clf, MODEL_DIR / "activity_rf_sklearn.joblib")
     with open(MODEL_DIR / "activity_model_metrics.json", "w") as f:
-        json.dump({**metrics, "gate_passed": gate_passed, "best_params": search.best_params_}, f, indent=2)
+        json.dump({
+            **metrics,
+            "gate_passed": gate_passed,
+            "best_params": search.best_params_,
+            "train_windows_real": int(len(train_idx)),
+            "train_windows_ltmm_weak": int(len(X_train) - len(train_idx)),
+            "ltmm_folded_in": LTMM_PSEUDOLABELS_PATH.exists(),
+        }, f, indent=2)
 
     print(f"\nSaved model to {MODEL_DIR / 'activity_rf_sklearn.joblib'}")
     print(f"Saved metrics to {MODEL_DIR / 'activity_model_metrics.json'}")

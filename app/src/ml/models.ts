@@ -36,6 +36,20 @@ export function predictActivity(featureVector: number[]): number {
   return forestPredict.predictProba(activityForest, featureVector);
 }
 
+const ACTIVITY_WALKING_THRESHOLD = 0.5;
+
+/**
+ * Collapses the activity model's P(walking) into the coarse ActivityState
+ * used by the rule engine and adherence model. The trained activity model
+ * only discriminates stationary-vs-walking from a phone accelerometer, so
+ * "running" and "in_vehicle" are not detected here -- a documented
+ * simplification, not a placeholder for future work in this prototype.
+ */
+export function classifyActivity(featureVector: number[]): { probability: number; activity: ActivityState } {
+  const probability = predictActivity(featureVector);
+  return { probability, activity: probability >= ACTIVITY_WALKING_THRESHOLD ? "walking" : "stationary" };
+}
+
 export interface AdherenceInput {
   locationHome: boolean;
   activity: ActivityState;

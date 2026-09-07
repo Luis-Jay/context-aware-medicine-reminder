@@ -30,18 +30,29 @@ ADHERENCE_FEATURE_NAMES = [
 
 
 def tree_to_json(tree):
+    # Full float64 precision -- NOT rounded. Earlier 6-decimal rounding of
+    # split thresholds caused occasional near-boundary test vectors to be
+    # routed to a different leaf than unrounded sklearn predicts (a sample
+    # landing within the rounding gap of a threshold), which surfaced as
+    # sporadic ~1e-2 predict_proba mismatches in the JS cross-validation
+    # (npm run test:ml) -- effectively one tree's leaf, out of 100, disagreeing
+    # per affected test vector. Full precision removes this discretization gap
+    # entirely; JSON size grows (~2-3x) but stays well within what's fine to
+    # bundle as a data asset (this was never the m2cgen function-size problem
+    # export_models.py's docstring describes -- that was about generated JS
+    # *code* size hitting Hermes function limits, not JSON *data* size).
     nodes = []
     n_nodes = tree.node_count
     for i in range(n_nodes):
         if tree.children_left[i] == -1:
             proba = tree.value[i][0]
             p1 = float(proba[1] / proba.sum()) if len(proba) > 1 else float(proba[0])
-            nodes.append({"leaf": True, "p1": round(p1, 6)})
+            nodes.append({"leaf": True, "p1": p1})
         else:
             nodes.append({
                 "leaf": False,
                 "f": int(tree.feature[i]),
-                "t": round(float(tree.threshold[i]), 6),
+                "t": float(tree.threshold[i]),
                 "l": int(tree.children_left[i]),
                 "r": int(tree.children_right[i]),
             })
