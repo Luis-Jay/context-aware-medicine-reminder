@@ -4,13 +4,10 @@ __pycache__/
 .DS_Store
 node_modules/
 
-# Raw/processed datasets are large and reproducible via ml/scripts/*.py
+# Raw datasets are ~45 GB; download them from their public sources.
+# Processed features (~10 MB) and trained .joblib models ARE tracked so
+# models can be retrained/inspected without the raw data.
 ml/data/raw/
-ml/data/processed/
-
-# Intermediate sklearn artifacts, reproducible via ml/scripts/train_*.py
-# (deployable exports in ml/models/exported/ ARE tracked)
-ml/models/*.joblib
 
 # Expo / React Native (app/)
 .expo/
