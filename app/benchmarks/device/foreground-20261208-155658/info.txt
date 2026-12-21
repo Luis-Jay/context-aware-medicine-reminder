@@ -1,0 +1,5 @@
+label=foreground minutes=15 doze=no
+device=motorola motorola one, Android 10 (API 29), cores=8
+app pid=21318 uid=u0a206
+standby bucket at start: 10
+standby bucket at end: 10

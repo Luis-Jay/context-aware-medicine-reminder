@@ -4,7 +4,9 @@ import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { Ionicons } from "@expo/vector-icons";
 import type { RootStackParamList } from "../navigation/RootNavigator";
 import Card from "../components/Card";
+import { DangerButton } from "../components/Buttons";
 import { colors, spacing, type } from "../theme";
+import { useStudy } from "../study/StudyContext";
 
 type Props = NativeStackScreenProps<RootStackParamList, "Developer">;
 
@@ -16,10 +18,11 @@ const ITEMS: { title: string; subtitle: string; icon: keyof typeof Ionicons.glyp
 ];
 
 export default function DeveloperScreen({ navigation }: Props) {
+  const { participant, resetEnrollmentForDevelopment } = useStudy();
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       <Text style={type.bodyMuted}>
-        Diagnostics for testing and thesis demonstration. Not part of the elderly-facing app.
+        Diagnostics for testing and thesis demonstration. Only reachable in development builds; participants never see this.
       </Text>
       {ITEMS.map((item) => (
         <Pressable key={item.route} onPress={() => navigation.navigate(item.route as never)}>
@@ -33,6 +36,11 @@ export default function DeveloperScreen({ navigation }: Props) {
           </Card>
         </Pressable>
       ))}
+      <Text style={[type.bodyMuted, { marginTop: spacing.lg }]}>
+        Enrolled as {participant?.code ?? "—"} ({participant?.arm ?? "—"}). Resetting returns to the consent flow; set
+        EXPO_PUBLIC_STUDY_ARM=fixed-time in .env to test the control version without Firebase.
+      </Text>
+      <DangerButton label="Reset enrollment (development only)" icon="refresh" onPress={() => { resetEnrollmentForDevelopment(); }} />
     </ScrollView>
   );
 }

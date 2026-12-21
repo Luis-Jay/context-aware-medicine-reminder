@@ -1,0 +1,11 @@
+
+=== Table 15 values: doze, 10.07 min ===
+CPU, % of one core:        mean 0.35, SD 0.69, max 2.10 (n=59)
+CPU, % of whole device:    mean 0.04, SD 0.09, max 0.26 (n=59)
+Memory (PSS, kB):          mean 126176.10, SD 321.77, max 126646.00 (n=10)
+Battery, app estimate:     n/a mAh in 10.07 min
+Battery capacity:          3000 mAh
+Battery level:             40% -> 40%
+Engine ticks:              0 in 10.07 min (≈ 4 per minute when running)
+Field test results:        0 (see field-test.jsonl)
+Saved in scripts/../benchmarks/device/doze-20261208-162706

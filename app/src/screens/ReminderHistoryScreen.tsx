@@ -36,15 +36,15 @@ export default function ReminderHistoryScreen() {
           <Text style={styles.medName}>{e.medicationName}</Text>
           <Text style={styles.dim}>
             scheduled {new Date(e.scheduledFor).toLocaleTimeString()} · delivered{" "}
-            {new Date(e.deliveredAt).toLocaleTimeString()}
+            {e.deliveredAt === null ? "— (confirmed before reminder)" : new Date(e.deliveredAt).toLocaleTimeString()}
           </Text>
           <Text style={e.deliveryType === "fallback" ? styles.fallback : styles.contextOk}>
-            {e.deliveryType === "fallback" ? "FALLBACK (30min timeout)" : "context-appropriate"}
+            {e.deliveryType === "fallback" ? "FALLBACK (30min timeout)" : e.deliveryType} · Group {e.medicineGroup} · {e.arm}
           </Text>
           <Text style={styles.dim}>
-            rule={String(e.contextAtDelivery.ruleFavorable)}, classifier=
-            {e.contextAtDelivery.classifierProbability.toFixed(3)}, home=
-            {String(e.contextAtDelivery.locationHome)}, activity={e.contextAtDelivery.activity}
+            {e.contextAtDelivery
+              ? `rule=${String(e.contextAtDelivery.ruleFavorable)}, classifier=${e.contextAtDelivery.classifierProbability.toFixed(3)}, home=${String(e.contextAtDelivery.locationHome)}, activity=${e.contextAtDelivery.activity}`
+              : "no context recorded (fixed-time version, Group B, or OS-delivered backup)"}
           </Text>
           <Text style={styles.status}>
             status: {e.status}

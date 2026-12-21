@@ -29,3 +29,8 @@ app/android/
 # Firebase config - real secrets, never commit
 app/.env
 .env*.local
+
+# Randomization key (output of app/scripts/generate-allocations.js) - researchers only
+allocations*.json
+app/allocations*.json
+app/.env.backup

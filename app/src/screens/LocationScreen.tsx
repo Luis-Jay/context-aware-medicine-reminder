@@ -4,13 +4,15 @@ import { useFocusEffect } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
 import Card from "../components/Card";
 import Screen from "../components/Screen";
+import MiniMap from "../components/MiniMap";
 import { PrimaryButton, SecondaryButton } from "../components/Buttons";
 import { colors, spacing, type } from "../theme";
-import { useLocation } from "../services/sensors";
+import IconBubble from "../components/IconBubble";
+import { useStudy } from "../study/StudyContext";
 import { getHomeCoordinate, setHomeCoordinate, isAtHome, haversineMeters, Coordinate } from "../services/home";
 
 export default function LocationScreen() {
-  const location = useLocation();
+  const { location } = useStudy();
   const [home, setHome] = useState<Coordinate | null>(null);
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState("");
@@ -42,10 +44,23 @@ export default function LocationScreen() {
   const title = location.status === "denied" ? "Allow location access" : location.status === "error" ? "Location unavailable" : !home ? "Let's save your home" : !location.coords ? "Finding your location..." : atHome ? "You're near home" : "You're away from home";
   return (
     <Screen>
-      <Text accessibilityRole="header" style={type.greeting}>My place</Text>
-      <Text style={type.bodyMuted}>A familiar place, one tap away.</Text>
+      <View style={styles.header}>
+        <IconBubble name="location" tone="sky" size={56} />
+        <View style={{ flex: 1 }}>
+          <Text accessibilityRole="header" style={type.greeting}>My place</Text>
+          <Text style={type.bodyMuted}>A familiar place, one tap away</Text>
+        </View>
+      </View>
       <Card style={styles.statusCard}>
-        <View style={styles.iconWrap}><Ionicons name={atHome ? "home" : "location"} size={44} color={colors.primary} /></View>
+        {location.status === "denied" || location.status === "error"
+          ? <View style={styles.iconWrap}><Ionicons name={atHome ? "home" : "location"} size={44} color={colors.primary} /></View>
+          : <MiniMap
+              current={location.coords}
+              home={home}
+              height={230}
+              accessibilityLabel="Map of your location and home. Tap to open in Maps."
+              onPress={location.coords ? () => openLink(`https://www.google.com/maps/search/?api=1&query=${location.coords!.latitude}%2C${location.coords!.longitude}`) : undefined}
+            />}
         <Text style={[type.title, styles.center]}>{title}</Text>
         <Text style={[type.bodyMuted, styles.center]}>
           {location.status === "denied" ? "Allow location in your phone settings to see how far you are from home."
@@ -58,7 +73,7 @@ export default function LocationScreen() {
         {location.coords && <PrimaryButton label="View my location in Maps" icon="map-outline" onPress={() => openLink(`https://www.google.com/maps/search/?api=1&query=${location.coords!.latitude}%2C${location.coords!.longitude}`)} />}
       </Card>
       <Card>
-        <View style={styles.homeHeading}><Ionicons name="home-outline" size={28} color={colors.primary} /><Text style={type.title}>My home</Text></View>
+        <View style={styles.homeHeading}><IconBubble name="home" tone="mint" size={48} /><Text style={type.title}>My home</Text></View>
         <Text style={[type.bodyMuted, styles.description]}>{home ? "Your home location is saved. Open Maps for directions when you need them." : "Stand at home, then tap Save my home below."}</Text>
         {home && <PrimaryButton label="Directions to home" icon="navigate-outline" onPress={() => openLink(`https://www.google.com/maps/dir/?api=1&destination=${home.latitude}%2C${home.longitude}`)} style={styles.action} />}
         <SecondaryButton label={saving ? "Saving home..." : home ? "Change home to this place" : "Save my home"} icon="home-outline" onPress={confirmHome} disabled={!location.coords || saving} style={styles.action} />
@@ -73,7 +88,8 @@ const styles = StyleSheet.create({
   statusCard: { gap: spacing.md, backgroundColor: colors.primarySoft, borderColor: colors.primarySoft },
   iconWrap: { width: 88, height: 88, borderRadius: 44, alignSelf: "center", alignItems: "center", justifyContent: "center", backgroundColor: colors.surface },
   center: { textAlign: "center" },
-  homeHeading: { flexDirection: "row", alignItems: "center", gap: spacing.sm },
+  header: { flexDirection: "row", alignItems: "center", gap: spacing.md, marginBottom: spacing.xs },
+  homeHeading: { flexDirection: "row", alignItems: "center", gap: spacing.md },
   description: { marginTop: spacing.md },
   action: { marginTop: spacing.md },
 });

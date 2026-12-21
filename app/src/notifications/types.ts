@@ -1,4 +1,5 @@
 import type { ActivityState, ReminderContext } from "../rules/adherenceRules";
+import type { MedicineGroup } from "../study/medicineCatalog";
 
 export type { ActivityState, ReminderContext };
 
@@ -15,15 +16,15 @@ export interface ReminderJob {
   medicationName: string;
   /** Epoch ms this occurrence was due. */
   scheduledFor: number;
+  /** Table 2 delay group after the stricter-rule merge for its time slot. */
+  group: MedicineGroup;
   status: ReminderJobStatus;
   /** Epoch ms of the most recent context re-evaluation, for the Adaptive Delay Module's 5-minute cadence. */
   lastEvaluatedAt: number | null;
   /** Set once a notification has actually been shown for this job. */
   deliveredEventId: string | null;
-  /** Epoch ms the user acknowledged/dismissed the delivered reminder, or null while still unconfirmed. */
+  /** Epoch ms the participant confirmed the dose ("I took it"), or null while still unconfirmed. */
   confirmedAt: number | null;
-  /** Epoch ms a "bring your medicine" departure follow-up was sent for this job, or null if none sent yet. */
-  departureFollowUpSentAt: number | null;
 }
 
 export function reminderJobKey(medicationId: string, scheduledFor: number): string {

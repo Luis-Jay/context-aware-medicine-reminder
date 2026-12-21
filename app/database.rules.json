@@ -1,0 +1,199 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "allocations": {
+      "$code": {
+        ".read": "auth != null && (!root.child('owners').child($code).exists() || root.child('owners').child($code).val() === auth.uid)",
+        ".write": false,
+        ".validate": "newData.val() === 'context-aware' || newData.val() === 'fixed-time'"
+      }
+    },
+
+    "owners": {
+      "$code": {
+        ".read": "auth != null && data.val() === auth.uid",
+        ".write": "auth != null && newData.val() === auth.uid && root.child('allocations').child($code).exists() && (!data.exists() || data.val() === auth.uid)",
+        ".validate": "newData.isString()"
+      }
+    },
+
+    "consents": {
+      "$code": {
+        ".read": false,
+        ".write": "auth != null && root.child('owners').child($code).val() === auth.uid && newData.exists()",
+        ".validate": "newData.hasChildren(['participantCode', 'typedName', 'consentVersion', 'consentedAt', 'comprehensionAttempts'])",
+        "participantCode": { ".validate": "newData.val() === $code" },
+        "typedName": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 200" },
+        "consentVersion": { ".validate": "newData.isString() && newData.val().length <= 200" },
+        "consentedAt": { ".validate": "newData.isNumber()" },
+        "comprehensionAttempts": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+        "$other": { ".validate": false }
+      }
+    },
+
+    "participants": {
+      "$code": {
+        ".read": "auth != null && root.child('owners').child($code).val() === auth.uid",
+        ".write": "auth != null && root.child('owners').child($code).val() === auth.uid",
+
+        "profile": {
+          ".validate": "newData.hasChildren(['participantCode', 'arm', 'allocatedArm', 'armSource', 'enrolledAt', 'platform', 'osVersion'])",
+          "participantCode": { ".validate": "newData.val() === $code" },
+          "arm": { ".validate": "newData.val() === 'context-aware' || newData.val() === 'fixed-time'" },
+          "allocatedArm": { ".validate": "newData.val() === root.child('allocations').child($code).val()" },
+          "armSource": { ".validate": "newData.val() === 'participant-choice'" },
+          "enrolledAt": { ".validate": "newData.isNumber()" },
+          "platform": { ".validate": "newData.isString() && newData.val().length <= 20" },
+          "osVersion": { ".validate": "newData.isString() && newData.val().length <= 40" },
+          "$other": { ".validate": false }
+        },
+
+        "reminderEvents": {
+          ".indexOn": ["scheduledFor"],
+          "$eventId": {
+            ".validate": "newData.hasChildren(['id', 'participantCode', 'arm', 'medicationId', 'medicationName', 'medicineGroup', 'scheduledFor', 'deliveryType', 'status'])",
+            "id": { ".validate": "newData.val() === $eventId" },
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "arm": { ".validate": "newData.val() === 'context-aware' || newData.val() === 'fixed-time'" },
+            "medicationId": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicationName": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicineGroup": { ".validate": "newData.val() === 'B' || newData.val() === 'C'" },
+            "scheduledFor": { ".validate": "newData.isNumber()" },
+            "deliveredAt": { ".validate": "newData.isNumber()" },
+            "deliveryType": { ".validate": "newData.val() === 'context-appropriate' || newData.val() === 'fallback' || newData.val() === 'scheduled' || newData.val() === 'confirmed-before-reminder'" },
+            "contextAtDelivery": {
+              ".validate": "newData.hasChildren(['locationHome', 'activity', 'ruleFavorable', 'classifierProbability'])",
+              "locationHome": { ".validate": "newData.isBoolean()" },
+              "activity": { ".validate": "newData.val() === 'stationary' || newData.val() === 'walking' || newData.val() === 'running' || newData.val() === 'in_vehicle'" },
+              "ruleFavorable": { ".validate": "newData.isBoolean()" },
+              "classifierProbability": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+              "$other": { ".validate": false }
+            },
+            "status": { ".validate": "newData.val() === 'delivered' || newData.val() === 'acknowledged' || newData.val() === 'dismissed'" },
+            "respondedAt": { ".validate": "newData.isNumber()" },
+            "responseTimeMs": { ".validate": "newData.isNumber()" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "scheduledDoses": {
+          ".indexOn": ["scheduledFor"],
+          "$doseId": {
+            ".validate": "newData.hasChildren(['id', 'participantCode', 'arm', 'medicationId', 'medicationName', 'medicineGroup', 'scheduledFor'])",
+            "id": { ".validate": "newData.val() === $doseId" },
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "arm": { ".validate": "newData.val() === 'context-aware' || newData.val() === 'fixed-time'" },
+            "medicationId": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicationName": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicineGroup": { ".validate": "newData.val() === 'B' || newData.val() === 'C'" },
+            "scheduledFor": { ".validate": "newData.isNumber()" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "dailyAdherence": {
+          "$date": {
+            ".validate": "$date.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/) && newData.hasChildren(['participantCode', 'arm', 'date', 'scheduled', 'acknowledged', 'computedAt'])",
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "arm": { ".validate": "newData.val() === 'context-aware' || newData.val() === 'fixed-time'" },
+            "date": { ".validate": "newData.val() === $date" },
+            "scheduled": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+            "acknowledged": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+            "adherenceRate": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "computedAt": { ".validate": "newData.isNumber()" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "sensorLogs": {
+          ".indexOn": ["timestamp"],
+          "$logId": {
+            ".validate": "root.child('participants').child($code).child('profile').child('arm').val() === 'context-aware' && newData.hasChildren(['participantCode', 'timestamp', 'locationHome', 'activity', 'hourOfDay', 'dayOfWeek'])",
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "timestamp": { ".validate": "newData.isNumber()" },
+            "latitude": { ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90" },
+            "longitude": { ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180" },
+            "locationHome": { ".validate": "newData.isBoolean()" },
+            "activity": { ".validate": "newData.val() === 'stationary' || newData.val() === 'walking' || newData.val() === 'running' || newData.val() === 'in_vehicle'" },
+            "activityProbability": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "hourOfDay": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 23" },
+            "dayOfWeek": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 6" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "withdrawal": {
+          ".validate": "newData.hasChildren(['participantCode', 'withdrawnAt'])",
+          "participantCode": { ".validate": "newData.val() === $code" },
+          "withdrawnAt": { ".validate": "newData.isNumber()" },
+          "reason": { ".validate": "newData.val() === 'too-many-reminders' || newData.val() === 'technical-problems' || newData.val() === 'privacy' || newData.val() === 'no-longer-taking' || newData.val() === 'other' || newData.val() === 'prefer-not-to-say'" },
+          "$other": { ".validate": false }
+        },
+
+        "notificationPermission": {
+          ".validate": "newData.hasChildren(['participantCode', 'granted', 'checkedAt'])",
+          "participantCode": { ".validate": "newData.val() === $code" },
+          "granted": { ".validate": "newData.isBoolean()" },
+          "checkedAt": { ".validate": "newData.isNumber()" },
+          "$other": { ".validate": false }
+        },
+
+        "medications": {
+          "$medicationId": {
+            ".validate": "newData.hasChildren(['participantCode', 'medicationId', 'name', 'medicineGroup', 'times', 'addedAt'])",
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "medicationId": { ".validate": "newData.val() === $medicationId" },
+            "name": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "catalogId": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicineGroup": { ".validate": "newData.val() === 'B' || newData.val() === 'C'" },
+            "times": {
+              "$i": { ".validate": "newData.isString() && newData.val().matches(/^[0-2][0-9]:[0-5][0-9]$/)" }
+            },
+            "addedAt": { ".validate": "newData.isNumber()" },
+            "removedAt": { ".validate": "newData.isNumber()" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "contextDecisions": {
+          ".indexOn": ["timestamp", "eventId"],
+          "$decisionId": {
+            ".validate": "root.child('participants').child($code).child('profile').child('arm').val() === 'context-aware' && newData.hasChildren(['participantCode', 'timestamp', 'eventId', 'medicationId', 'medicineGroup', 'scheduledFor', 'minutesSinceScheduled', 'decision'])",
+            "participantCode": { ".validate": "newData.val() === $code" },
+            "timestamp": { ".validate": "newData.isNumber()" },
+            "eventId": { ".validate": "newData.isString() && newData.val().length <= 140" },
+            "medicationId": { ".validate": "newData.isString() && newData.val().length <= 100" },
+            "medicineGroup": { ".validate": "newData.val() === 'C'" },
+            "scheduledFor": { ".validate": "newData.isNumber()" },
+            "minutesSinceScheduled": { ".validate": "newData.isNumber() && newData.val() >= -5 && newData.val() <= 1440" },
+            "locationHome": { ".validate": "newData.isBoolean()" },
+            "activity": { ".validate": "newData.val() === 'stationary' || newData.val() === 'walking' || newData.val() === 'running' || newData.val() === 'in_vehicle'" },
+            "activityProbability": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "classifierProbability": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "classifierFavorable": { ".validate": "newData.isBoolean()" },
+            "ruleFavorable": { ".validate": "newData.isBoolean()" },
+            "decision": { ".validate": "newData.val() === 'deliver' || newData.val() === 'delay' || newData.val() === 'fallback'" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "$other": { ".validate": false }
+      }
+    },
+
+    "benchmarks": {
+      "$id": {
+        ".read": false,
+        ".write": "auth != null && !data.exists()",
+        ".validate": "newData.hasChildren(['startedAt', 'device', 'engine', 'batches', 'randomForest', 'rule', 'activityModel'])"
+      }
+    },
+
+    "debugEvents": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}

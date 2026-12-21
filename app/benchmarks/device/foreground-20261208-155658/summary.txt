@@ -1,0 +1,11 @@
+
+=== Table 15 values: foreground, 15.03 min ===
+CPU, % of one core:        mean 17.51, SD 2.37, max 25.70 (n=88)
+CPU, % of whole device:    mean 2.21, SD 0.29, max 3.19 (n=88)
+Memory (PSS, kB):          mean 165047.27, SD 2662.21, max 167857.00 (n=15)
+Battery, app estimate:     0.0999 mAh in 15.03 min (≈ 0.40 mAh/hour)
+Battery capacity:          3000 mAh
+Battery level:             25% -> 25%
+Engine ticks:              60 in 15.03 min (≈ 4 per minute when running)
+Field test results:        0 (see field-test.jsonl)
+Saved in scripts/../benchmarks/device/foreground-20261208-155658

@@ -25,6 +25,7 @@ export function PrimaryButton({ label, onPress, disabled, loading, icon, style }
         styles.primary,
         (disabled || loading) && styles.disabled,
         pressed && !disabled && !loading && styles.primaryPressed,
+        pressed && !disabled && !loading && styles.squish,
         style,
       ]}
     >
@@ -52,6 +53,7 @@ export function SecondaryButton({ label, onPress, disabled, icon, style }: Butto
         styles.secondary,
         disabled && styles.disabled,
         pressed && !disabled && styles.secondaryPressed,
+        pressed && !disabled && styles.squish,
         style,
       ]}
     >
@@ -73,6 +75,7 @@ export function DangerButton({ label, onPress, disabled, icon, style }: ButtonPr
         styles.danger,
         disabled && styles.disabled,
         pressed && !disabled && styles.dangerPressed,
+        pressed && !disabled && styles.squish,
         style,
       ]}
     >
@@ -93,17 +96,25 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   icon: { marginRight: spacing.sm },
-  disabled: { opacity: 0.45 },
+  squish: { transform: [{ scale: 0.97 }] },
+  disabled: { opacity: 0.45, shadowOpacity: 0, elevation: 0 },
 
-  primary: { backgroundColor: colors.primary },
+  primary: {
+    backgroundColor: colors.primary,
+    shadowColor: colors.primary,
+    shadowOpacity: 0.3,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 5 },
+    elevation: 4,
+  },
   primaryPressed: { backgroundColor: colors.primaryPressed },
   primaryText: { flexShrink: 1, textAlign: "center", color: colors.textOnPrimary },
 
-  secondary: { backgroundColor: colors.primarySoft, borderWidth: 1, borderColor: colors.primary },
-  secondaryPressed: { backgroundColor: "#D3E6DF" },
+  secondary: { backgroundColor: colors.primarySoft, borderWidth: 2, borderColor: colors.primarySoft },
+  secondaryPressed: { backgroundColor: colors.primarySoftPressed },
   secondaryText: { flexShrink: 1, textAlign: "center", color: colors.primary },
 
-  danger: { backgroundColor: colors.dangerSoft, borderWidth: 1, borderColor: colors.danger },
-  dangerPressed: { backgroundColor: "#F6D5D0" },
+  danger: { backgroundColor: colors.dangerSoft, borderWidth: 2, borderColor: colors.dangerSoft },
+  dangerPressed: { backgroundColor: colors.dangerSoftPressed },
   dangerText: { flexShrink: 1, textAlign: "center", color: colors.danger },
 });

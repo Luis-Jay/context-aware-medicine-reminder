@@ -17,5 +17,5 @@ export default function Screen({ children }: { children: React.ReactNode }) {
 
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.background },
-  content: { padding: spacing.lg, paddingBottom: spacing.xl, gap: spacing.md, width: "100%", maxWidth: 680, alignSelf: "center" },
+  content: { padding: spacing.lg, paddingBottom: 140, gap: spacing.md, width: "100%", maxWidth: 680, alignSelf: "center" },
 });

@@ -1,0 +1,11 @@
+
+=== Table 15 values: background, 15.02 min ===
+CPU, % of one core:        mean -3.13, SD 490.71, max 3079.00 (n=88)
+CPU, % of whole device:    mean 0.07, SD 0.21, max 1.87 (n=88)
+Memory (PSS, kB):          mean 131147.53, SD 1958.24, max 138143.00 (n=15)
+Battery, app estimate:     0.00159 mAh in 15.02 min (≈ 0.01 mAh/hour)
+Battery capacity:          3000 mAh
+Battery level:             32% -> 32%
+Engine ticks:              0 in 15.02 min (≈ 4 per minute when running)
+Field test results:        0 (see field-test.jsonl)
+Saved in scripts/../benchmarks/device/background-20261208-161204

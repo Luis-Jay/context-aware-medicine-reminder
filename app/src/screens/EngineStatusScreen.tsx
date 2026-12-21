@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, ScrollView, StyleSheet } from "react-native";
-import { useNotificationEngine } from "../notifications/notificationEngine";
+import { useStudy } from "../study/StudyContext";
 
 /**
  * Live view into the notification engine's job queue -- lets a developer
@@ -9,11 +9,12 @@ import { useNotificationEngine } from "../notifications/notificationEngine";
  * real medications and live sensor data, without digging through logs.
  */
 export default function EngineStatusScreen() {
-  const engine = useNotificationEngine();
+  const { engine, arm } = useStudy();
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
       <Text style={styles.section}>Engine</Text>
+      <Text>Study version: {arm}</Text>
       <Text>Ready: {String(engine.ready)}</Text>
       <Text>Push permission granted: {String(engine.pushGranted)}</Text>
       <Text>

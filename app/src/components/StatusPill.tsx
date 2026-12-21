@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, StyleSheet } from "react-native";
-import { colors, radii, spacing, type } from "../theme";
+import { colors, fonts, radii, spacing, type } from "../theme";
 
 export type PillTone = "neutral" | "safe" | "warning" | "danger";
 
@@ -15,7 +15,7 @@ export default function StatusPill({ label, tone = "neutral" }: { label: string;
   const t = TONE_STYLES[tone];
   return (
     <View style={[styles.pill, { backgroundColor: t.bg }]}>
-      <Text style={[type.caption, { color: t.fg, fontWeight: "700" }]}>{label}</Text>
+      <Text style={[type.caption, { color: t.fg, fontFamily: fonts.extraBold }]}>{label}</Text>
     </View>
   );
 }

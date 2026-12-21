@@ -1,0 +1,204 @@
+Statistics since last charge:
+  System starts: 0, currently on battery: true
+  Estimated battery capacity: 3000 mAh
+  Min learned battery capacity: 3004 mAh
+  Max learned battery capacity: 3004 mAh
+  Time on battery: 10m 5s 136ms (100.0%) realtime, 10m 5s 136ms (100.0%) uptime
+  Time on battery screen off: 3m 15s 879ms (32.4%) realtime, 3m 15s 880ms (32.4%) uptime
+  Time on battery screen doze: 0ms (0.0%)
+  Total run time: 10m 5s 140ms realtime, 10m 5s 140ms uptime
+  Discharge: 0 mAh
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Screen on discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Start clock time: 2026-12-08-16-27-07
+  Screen on: 6m 49s 257ms (67.6%) 4x, Interactive: 6m 40s 91ms (66.1%)
+  Screen brightnesses:
+    dark 6m 49s 257ms (100.0%)
+  Device full idling: 10m 4s 139ms (99.8%) 1x
+  Idle mode full time: 10m 4s 139ms (99.8%) 1x -- longest 0ms 
+  Connectivity changes: 2
+  Total partial wakelock time: 22s 309ms
+
+  CONNECTIVITY POWER SUMMARY START
+  Logging duration for connectivity statistics: 10m 5s 136ms 
+  Cellular Statistics:
+     Cellular kernel active time: 0ms (0.0%)
+     Cellular Sleep time:  9m 26s 687ms (93.6%)
+     Cellular Idle time:   7s 228ms (1.2%)
+     Cellular Rx time:     32s 162ms (5.3%)
+     Cellular Tx time:     
+       less than 0dBm:  0ms (0.0%)
+       0dBm to 8dBm:  0ms (0.0%)
+       8dBm to 15dBm:  0ms (0.0%)
+       15dBm to 20dBm:  0ms (0.0%)
+       above 20dBm:  0ms (0.0%)
+     Cellular data received: 0B
+     Cellular data sent: 0B
+     Cellular packets received: 0
+     Cellular packets sent: 0
+     Cellular Radio Access Technology:
+       none 10m 5s 136ms (100.0%) 
+     Cellular Rx signal strength (RSRP):
+       great (greater than -98dBm):  10m 5s 136ms (100.0%) 
+  Wifi Statistics:
+     Wifi kernel active time: 7m 47s 430ms (77.2%)
+     WiFi Scan time:  21s 552ms (3.6%)
+     WiFi Sleep time:  7m 40s 456ms (76.1%)
+     WiFi Idle time:   2m 24s 683ms (23.9%)
+     WiFi Rx time:     0ms (0.0%)
+     WiFi Tx time:     0ms (0.0%)
+     Wifi data received: 220.55KB
+     Wifi data sent: 151.54KB
+     Wifi packets received: 567
+     Wifi packets sent: 656
+     Wifi states:
+       disconn 3s 780ms (0.6%) 
+       sta 10m 1s 356ms (99.4%) 
+     Wifi supplicant states:
+       disconn 3s 75ms (0.5%) 
+       associating 126ms (0.0%) 
+       associated 8s 107ms (1.3%) 
+       4-way-handshake 121ms (0.0%) 
+       group-handshake 242ms (0.0%) 
+       completed 9m 53s 465ms (98.1%) 
+     Wifi Rx signal strength (RSSI):
+         moderate (-77.5dBm to -66.25dBm): 3m 3s 723ms (30.4%) 
+         good (-66.25dBm to -55dBm): 7m 1s 413ms (69.6%) 
+  GPS Statistics:
+     GPS signal quality (Top 4 Average CN0):
+      poor (less than 20 dBHz): 0ms (0.0%) 
+      good (greater than 20 dBHz): 0ms (0.0%) 
+  CONNECTIVITY POWER SUMMARY END
+
+  Bluetooth total received: 0B, sent: 0B
+  Bluetooth scan time: 6m 40s 257ms 
+     Bluetooth Idle time:   29s 449ms (4.9%)
+     Bluetooth Rx time:     1m 18s 322ms (12.9%)
+     Bluetooth Tx time:     1s 280ms (0.2%)
+     Bluetooth Battery drain: 0.558mAh
+
+  Device battery use since last full charge
+    Amount discharged (lower bound): 0
+    Amount discharged (upper bound): 0
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 0
+    Amount discharged while screen doze: 0
+
+  Estimated power use (mAh):
+    Capacity: 3000, Computed drain: 17.6, actual drain: 0
+    Screen: 13.2 Excluded from smearing
+    Cell standby: 1.68 ( radio=1.68 ) Excluded from smearing
+    Uid 1000: 0.726 ( wake=0.000682 wifi=0.0161 gps=0.000124 sensor=0.709 ) Excluded from smearing
+    Idle: 0.672 Excluded from smearing
+    Bluetooth: 0.558 ( bt=0.558 ) Including smearing: 0.657 ( proportional=0.0994 )
+    Uid 0: 0.209 ( wake=0.193 wifi=0.0159 ) Excluded from smearing
+    Uid u0a127: 0.151 ( sensor=0.151 ) Including smearing: 0.178 ( proportional=0.0269 )
+    Wifi: 0.137 ( wifi=0.137 ) Including smearing: 0.162 ( proportional=0.0244 )
+    Uid u0a199: 0.0594 ( wake=0.0134 wifi=0.0460 ) Including smearing: 0.0700 ( proportional=0.0106 )
+    Uid u0a181: 0.0542 ( wifi=0.0542 ) Including smearing: 0.0638 ( proportional=0.00965 )
+    Uid u0a142: 0.0476 ( wake=0.000188 wifi=0.0474 sensor=0.0000551 ) Including smearing: 0.0561 ( proportional=0.00848 )
+    Uid u0a178: 0.0334 ( wake=0.0000456 wifi=0.0333 sensor=0.00000821 ) Including smearing: 0.0393 ( proportional=0.00594 )
+    Uid 1051: 0.0247 ( wifi=0.0247 ) Excluded from smearing
+    Uid u0a134: 0.0227 ( wifi=0.0227 ) Including smearing: 0.0267 ( proportional=0.00404 )
+    Uid 1020: 0.0218 ( wifi=0.0218 ) Excluded from smearing
+    Uid u0a138: 0.00964 ( wake=0.00963 sensor=0.0000112 ) Including smearing: 0.0114 ( proportional=0.00172 )
+    Uid u0a140: 0.00151 ( wake=0.000711 sensor=0.000803 ) Excluded from smearing
+    Uid 1001: 0.0000822 ( wake=0.0000822 ) Excluded from smearing
+    Uid 1027: 0.0000122 ( wake=0.0000122 ) Excluded from smearing
+
+  1000:
+    Wi-Fi network: 3.42KB received, 3.58KB sent (packets 23 received, 27 sent)
+    Wifi Running: 0ms (0.0%)
+    Full Wifi Lock: 0ms (0.0%)
+    Wifi Scan (blamed): 860ms (0.1%) 1x
+    Wifi Scan (actual): 860ms (0.1%) 1x
+    Background Wifi Scan: 0ms (0.0%) 0x
+    User activity: 2 other, 1 button, 13 touch
+    Wake lock ActivityManager-Sleep: 103ms partial (1 times) max=264 actual=264 realtime
+    Wake lock WifiSuspend: 62ms partial (1 times) max=225 actual=225 realtime
+    Wake lock *alarm* realtime
+    Wake lock PhoneWindowManager.mPowerKeyWakeLock: 86ms partial (1 times) max=86 realtime
+    Wake lock NetworkLocationScanner: 276ms partial (0 times) max=730 actual=730 realtime
+    Wake lock NetworkStats realtime
+    Wake lock *telephony-radio* realtime
+    Wake lock PendingIntentClient: 2ms partial (1 times) max=8 actual=8 realtime
+    Wake lock *location* realtime
+    Wake lock GnssLocationProvider: 1ms partial (1 times) max=1 realtime
+    Wake lock NetworkLocationLocator realtime
+    Wake lock NetworkTimeUpdateService realtime
+    Wake lock AnyMotionDetector realtime
+    Wake lock ConnectivityService realtime
+    Wake lock startDream: 85ms partial (1 times) max=202 actual=202 realtime
+    Wake lock deviceidle_going_idle realtime
+    TOTAL wake: 615ms blamed partial, 826ms actual partial realtime
+    Sensor GPS: 28ms realtime (1 times)
+    Sensor 1: 8ms realtime (1 times)
+    Sensor 6: 6m 23s 803ms realtime (1 times)
+    Sensor 7: 6m 40s 182ms realtime (1 times)
+    Sensor 25: 16ms realtime (1 times)
+    Sensor 37: 6m 39s 850ms realtime (1 times)
+    Sensor 42: 6m 23s 802ms realtime (1 times)
+    Sensor 43: 6m 23s 382ms realtime (1 times)
+    Foreground for: 10m 5s 136ms 
+    Total running: 10m 5s 136ms 
+    Total cpu time: u=47s 470ms s=41s 260ms 
+    Proc android.hardware.memtrack@1.0-service:
+      CPU: 20ms usr + 50ms krn ; 0ms fg
+    Proc sensors.qti:
+      CPU: 30ms usr + 50ms krn ; 0ms fg
+    Proc android.hardware.power@1.0-service:
+      CPU: 10ms usr + 10ms krn ; 0ms fg
+    Proc servicemanager:
+      CPU: 70ms usr + 80ms krn ; 0ms fg
+    Proc android.hardware.light@2.0-service:
+      CPU: 10ms usr + 10ms krn ; 0ms fg
+    Proc capsense_reset:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc android.hardware.health@2.0-service:
+      CPU: 20ms usr + 160ms krn ; 0ms fg
+    Proc android.system.suspend@1.0-service:
+      CPU: 70ms usr + 50ms krn ; 0ms fg
+    Proc android.hardware.graphics.composer@2.1-service:
+      CPU: 6s 820ms usr + 5s 70ms krn ; 0ms fg
+    Proc cnd:
+      CPU: 0ms usr + 70ms krn ; 0ms fg
+    Proc android.hardware.graphics.allocator@2.0-service:
+      CPU: 0ms usr + 70ms krn ; 0ms fg
+    Proc com.motorola.process.system:
+      CPU: 180ms usr + 70ms krn ; 0ms fg
+    Proc surfaceflinger:
+      CPU: 18s 630ms usr + 17s 130ms krn ; 0ms fg
+    Proc cnss-daemon:
+      CPU: 30ms usr + 120ms krn ; 0ms fg
+    Proc system:
+      CPU: 8s 620ms usr + 5s 400ms krn ; 0ms fg
+    Proc hwservicemanager:
+      CPU: 40ms usr + 20ms krn ; 0ms fg
+    Proc android.hardware.sensors@1.0-service:
+      CPU: 1s 300ms usr + 1s 520ms krn ; 0ms fg
+    Proc android.hardware.biometrics.fingerprint@2.1-service-ets:
+      CPU: 20ms usr + 50ms krn ; 0ms fg
+    Apk com.motorola.motocare.internal:
+      Service com.motorola.motocare.internal.batterystats.BatteryStatsIntentService:
+        Created for: 373ms uptime
+        Starts: 3, launches: 3
+    Apk android:
+      Wakeup alarm *walarm*:WriteBufferAlarm: 0 times
+      Wakeup alarm *walarm*:WifiConnectivityManager Schedule Periodic Scan Timer: 0 times
+  u0a206:
+    Cached for: 10m 5s 136ms 
+    Total running: 10m 5s 136ms 
+    Total cpu time: u=1s 999ms s=540ms 
+    Proc com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0:
+      CPU: 50ms usr + 110ms krn ; 0ms fg
+    Proc com.thesis.medreminder:
+      CPU: 1s 420ms usr + 330ms krn ; 0ms fg
+
+Total cpu time reads: 0
+Batched cpu time reads: 0
+Batching Duration (min): 62
+All UID cpu time reads since the later of device start or stats reset: 80
+UIDs removed since the later of device start or stats reset: 0
