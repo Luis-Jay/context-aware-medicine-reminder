@@ -34,3 +34,6 @@ app/.env
 allocations*.json
 app/allocations*.json
 app/.env.backup
+
+# Local tool settings
+.claude/
